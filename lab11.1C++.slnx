@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lab11.1C++/lab11.1C++.vcxproj" />
+  <Project Path="unit11.1c++/unit11.1c++.vcxproj" />
+</Solution>
